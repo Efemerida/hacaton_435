@@ -1,0 +1,5 @@
+class NoConnectionException implements Exception{
+
+
+
+}
